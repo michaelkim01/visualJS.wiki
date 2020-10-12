@@ -17,6 +17,9 @@ In addition, this project will include:
 * a list of links to literature that backs up calculation of daily nutritional needs.
 * A production README.
 
+## Wireframe
+![](https://wireframe.cc/Dg1qev)
+
 ### This project will be implemented with the following technologies:
 * JS and D3 for data visualization.
 * API for nutritional values of food items. (If such API exists. Otherwise, start with a simple list for this project)
