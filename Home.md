@@ -18,7 +18,7 @@ In addition, this project will include:
 * A production README.
 
 ## Wireframe
-![](https://wireframe.cc/Dg1qev)
+https://wireframe.cc/Dg1qev
 
 ### This project will be implemented with the following technologies:
 * JS and D3 for data visualization.
